@@ -1,156 +1,30 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="it">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Progetti Gabriel Jones</title>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
-  <link rel="stylesheet" href="/assets/bootstrap-italia/dist/css/bootstrap-italia.min.css">
-  <link rel="stylesheet" href="/assets/style.css">
-  <style>
-    body {
-      margin: 0;
-      font-family: 'arial', serif;
-    }
-    header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 20px 30px;
-      background-color: white;
-      border-bottom: 1px solid #eee;
-      position: relative;
-      z-index: 1000;
-      font-family: 'Playfair Display', serif;
-    }
-
-    .logo {
-      font-size: 36px;
-      font-weight: bold;
-      letter-spacing: 5px;
-      font-family: 'Playfair Display', serif;
-    }
-
-    nav {
-      display: flex;
-      gap: 40px;
-      font-family: 'Playfair Display', serif;
-    }
-
-    nav a {
-      text-decoration: none;
-      color: black;
-      font-size: 14px;
-      letter-spacing: 2px;
-      font-family: 'Playfair Display', serif;
-    }
-
-    nav a:hover {
-      color: #888;
-    }
-
-    .menu-toggle {
-      display: none;
-      flex-direction: column;
-      cursor: pointer;
-    }
-
-    .menu-toggle div {
-      width: 25px;
-      height: 3px;
-      background-color: black;
-      margin: 4px 0;
-    }
-
-    /* MOBILE STYLES */
-    @media (max-width: 768px) {
-      nav {
-        position: fixed;
-        left: -250px;
-        top: 0;
-        height: 100%;
-        width: 200px;
-        background-color: white;
-        flex-direction: column;
-        padding: 60px 20px;
-        gap: 20px;
-        box-shadow: 2px 0 10px rgba(0,0,0,0.1);
-        transition: left 0.3s ease;
-      }
-
-      nav.open {
-        left: 0;
-      }
-
-      .menu-toggle {
-        display: flex;
-      }
-    }
-  </style>
-  <script>
-    const toggle = document.getElementById('menu-toggle');
-    const nav = document.getElementById('mobile-nav');
-
-    toggle.addEventListener('click', () => {
-      nav.classList.toggle('open');
-    });
-  </script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Progetti, idee e collaborazioni di Gabriel Jones. Un archivio creativo in continua evoluzione.">
+<meta name="theme-color" content="#f3f1ec">
+<title>Progetti — Gabriel Jones</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="portfolio.css"><script defer src="portfolio.js"></script>
 </head>
 <body>
-<div class="it-header-slim-wrapper">
-  <div class="container">
-    <div class="row">
-      <div class="col-12">
-        <div class="it-header-slim-wrapper-content">
-          <a class="d-none d-lg-block navbar-brand" href="/siti/"> 
-            <img src="/assets/logo.png" alt="Logo" width="40" height="40">Sito appartenente a gabrieljones.it
-          </a>
-          <div class="header-slim-right-zone">
-            <!-- Account options -->
-            
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-  
-  
-  
-  
-  
-  <header>
-    <div class="logo">Progetti GMJ</div>
-    <div class="menu-toggle" id="menu-toggle">
-      <div></div>
-      <div></div>
-      <div></div>
-    </div>
-    <nav id="mobile-nav">
-      <a href="/progetti/arenagiovani/">ARENA GIOVANI</a>
-      <a href="/progetti/upid/">UPID</a>
-      <a href="/progetti/bibliotecando/">BIBLIOTECANDO</a>
-      <a href="/progetti/all/">MORE</a>
-    </nav>
-  </header>
-
-  <div class="container">
-    <script type="text/javascript" src="https://www.protezionecivile.fvg.it/widgets/pcrfvgit_alert.js"></script><div class="pcrfvgit_alert_widget" data-istatcode="93022"></div>
-      </div>
-
-<div class="container text-center">
-  <div class="row">
-    <div class="col">
-      <img src="https://www.gravatar.com/avatar/8cfc128d9a57425c7439f3e5ac981f74?s=500" class="img-fluid" alt="...">
-    </div>
-    <div class="col">
-      <img src="https://www.gravatar.com/avatar/8cfc128d9a57425c7439f3e5ac981f74?s=500" class="img-fluid" alt="...">
-    </div>
-  </div>
-</div>
-
-
-
-</body>
-</html>
+<header class="topline"><a class="wordmark" href="#home">GJ<span>®</span></a><span class="top-note">Archivio creativo · 2026—27</span><button class="menu-toggle" aria-label="Apri il menu" aria-expanded="false"><span></span><span></span></button></header>
+<nav class="navigation" aria-label="Navigazione"><a href="#progetti">Progetti</a><a href="#approccio">Approccio</a><a href="#contatti">Contatti <span>↗</span></a><a class="back-link" href="https://gabrieljones.it">← Sito principale</a></nav>
+<main>
+<section class="hero wrap" id="home"><span class="eyebrow"><i></i> Uno spazio per idee in movimento</span><h1>Le idee<br>prendono <em>forma.</em></h1><div class="hero-foot"><p>Progetti, collaborazioni e sperimentazioni. Un archivio del lavoro che faccio e delle cose che mi piace costruire.</p><a class="circle-link" href="#progetti" aria-label="Vai ai progetti">↓</a></div><div class="hero-index"><span>GJ / PROJECTS</span><span>RICERCA · DESIGN · COMUNICAZIONE</span></div></section>
+<section class="projects wrap" id="progetti"><div class="section-head"><div><span class="eyebrow">01 — Archivio</span><h2>Progetti<span class="asterisk">*</span></h2></div><p>Una raccolta in evoluzione.<br>Ogni progetto, una direzione.</p></div>
+<div class="filters" role="group" aria-label="Filtra i progetti"><button class="filter active" data-filter="all">Tutti <span>05</span></button><button class="filter" data-filter="published">Online</button><button class="filter" data-filter="developing">In sviluppo</button></div>
+<div class="project-grid">
+<a class="project-card card-arena" data-category="published" href="/progetti/arenagiovani/"><div class="visual visual-arena"><span class="visual-top">01 / COMMUNITY</span><div class="arena-type">ARENA<br><em>GIOVANI</em></div><span class="visual-bottom">COMUNITÀ · PARTECIPAZIONE</span></div><div class="card-meta"><div><span class="status">Online</span><h3>Arena Giovani</h3><p>Comunità, iniziative e partecipazione.</p></div><b>↗</b></div></a>
+<a class="project-card" data-category="published" href="/progetti/upid/"><div class="visual visual-upid"><span class="visual-top">02 / ORGANIZZAZIONE</span><div class="upid-type">UP<span>·</span>ID</div><span class="visual-bottom">IDENTITÀ · PROGETTO</span></div><div class="card-meta"><div><span class="status">Online</span><h3>UPID</h3><p>Un progetto e la sua identità.</p></div><b>↗</b></div></a>
+<a class="project-card" data-category="published" href="/progetti/bibliotecando/"><div class="visual visual-biblio"><span class="visual-top">03 / CULTURA</span><div class="biblio-type">biblio<br><i>tecando.</i></div><span class="visual-bottom">CULTURA · CONOSCENZA</span></div><div class="card-meta"><div><span class="status">Online</span><h3>Bibliotecando</h3><p>Un progetto dedicato alla cultura.</p></div><b>↗</b></div></a>
+<div class="project-card" data-category="developing"><div class="visual visual-playbook"><span class="visual-top">04 / CONCEPT</span><div class="playbook-type">P<span>—</span>B</div><span class="visual-bottom">STRATEGIA · IDENTITÀ · METODO</span></div><div class="card-meta"><div><span class="status status-progress">In sviluppo</span><h3>Progetto Playbook</h3><p>Un progetto in costruzione.</p></div><b>↗</b></div></div>
+<div class="project-card" data-category="developing"><div class="visual visual-inspired"><span class="visual-top">05 / PERSONALE</span><div class="inspired-type">Inspired<br><i>by</i> Gabriel<span>✳</span></div><span class="visual-bottom">RICERCA · DIREZIONE CREATIVA</span></div><div class="card-meta"><div><span class="status status-progress">In sviluppo</span><h3>Inspired by Gabriel</h3><p>Ricerca personale e sperimentazione.</p></div><b>↗</b></div></div>
+</div><p class="footnote">* L'archivio cresce insieme ai progetti. Alcune schede sono concept e verranno aggiornate con i materiali definitivi.</p></section>
+<section class="approach wrap" id="approccio"><div class="section-head"><div><span class="eyebrow">02 — Approccio</span><h2>Curiosità,<br><em>metodo, visione.</em></h2></div><span class="edition">NOTE / 001</span></div><div class="approach-content"><p class="approach-lead">Mi piace seguire un'idea dall'intuizione fino alla sua forma concreta.</p><div class="approach-copy"><p>Ogni progetto è un'occasione per imparare, mettere in relazione persone e competenze, sperimentare linguaggi e trovare soluzioni. Qui raccolgo il percorso, non soltanto il risultato.</p><a href="https://gabrieljones.it#about" class="underlink">Scopri il mio profilo <span>↗</span></a></div></div></section>
+<section class="contact wrap" id="contatti"><span class="eyebrow">03 — Contatti</span><h2>Hai un progetto<br>in <em>mente?</em></h2><div class="contact-foot"><p>Hai una proposta, un'idea o vuoi collaborare? Scrivimi.</p><a href="mailto:gabriel.jones@18f.it">Parliamone <span>↗</span></a></div></section>
+</main>
+<footer class="footer"><a class="wordmark" href="#home">GJ<span>®</span></a><span>© <span id="year"></span> Gabriel Jones</span><a href="https://gabrieljones.it">gabrieljones.it ↗</a></footer>
+</body></html>
